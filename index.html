@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<link>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" >
+    <style>
+        body{
+           opacity: 1.5;
+           background-color: rgb(84, 83, 83); 
+        }
+        nav{
+             display: flex;
+             gap: 3px;
+             position: sticky;
+             background-color: rgb(239, 232, 232);
+             color: white;
+        }
+        nav img{
+            width: 20vh;
+            height: 20vh;
+            gap: 20;
+            padding: 10px;
+            border-radius: 40vh;
+        }
+        ul{
+            display: flex;
+            list-style: none;
+            gap: 25%;
+            margin: 5%;
+            font-size: 3vh;
+        }
+        nav h1{
+            margin: 3%;
+            font-size: 10vh;
+            color: black;
+            align-items: center;
+        }
+        .menu-item{
+            background-color: white;
+            display: inline-block;
+            width: 50vh;
+            height: auto;
+            gap: 20rem;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 5px;
+            
+        }
+        
+        a{
+            color: rgb(18, 17, 17);
+            text-decoration: none;
+        }
+        a:hover{
+            color: blue;
+        }
+        .img1{
+            height: 50vh;
+            width: 100%;
+            margin-top: 1%;
+        }
+        .quotes{
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            color: white;
+        }
+        h3{
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+           
+        }
+        .summary{
+            text-align: justify;
+            width: 60%;
+            height: 50%;
+            font-size: 25px;
+            line-height: 1.5;
+        }
+        .about{
+            display: flex;
+            gap: 3%;
+        }
+        .img2{
+            width: 30%;
+            height: 65vh;
+        }
+        iframe{
+            width: 80%;
+            height: 50vh;
+            align-items: center;
+            justify-content: center;
+            margin-top: 2%;
+            margin-left: 10%;
+            text-align: center;
+        }
+        .images{
+            width: 20vh;
+            height: 20vh;
+            border-radius: 50%;
+            box-shadow: 0px 5px 5px 0px;
+            color: white;
+        }
+        form{
+            display: inline-block;
+            background-color: rgb(82, 82, 84);
+            width: 50vh;
+            height: 80vh;
+            margin-top: 7%;
+            padding: 2%;
+            margin-left: 8%;
+        }
+       textarea{
+            display: block;
+            margin-top: 3%;
+            width: 20vw;
+            height: 10vh;
+        }
+       input{
+            display: block;
+            margin-top: 3%;
+            width: 20vw;
+            height: 4vh;
+        }
+        .label{
+            font-size: 3vh;
+            margin-top: 4%;
+        }
+        button{
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-color: blue;
+            color: white;
+            font-size: 1rem;
+            margin-top: 10%;
+            width: 25vh;
+            height: 7vh;
+        }
+    </style>
+</head>
+<body>
+    <nav  id="home">
+        <img src="https://img.freepik.com/premium-vector/letter-r-chef-logo-concept-restaurant-sigh-vector-template_752325-155947.jpg?semt=ais_hybrid&w=740&q=80">
+        <h1>Ranjani Restaurant</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>   
+        </ul>   
+    </nav>
+    <div>
+        <img class="img1" src="https://img.freepik.com/free-photo/top-view-table-full-food_23-2149209253.jpg?semt=ais_hybrid&w=740&q=80">
+        <h1 class="quotes">"😇Good food is the foundation of genuine happiness🤗"</h1>
+    </div>
+    <div class="about" id="about">
+       <img class="img2" src="https://mir-s3-cdn-cf.behance.net/project_modules/fs/236f0d76128175.5c60ecdfead4b.png">    
+       <p class="summary">A food restaurant is a place where people visit to enjoy prepared meals and beverages. Restaurants offer a variety of dishes, ranging from traditional local food to international cuisines, to satisfy different tastes and preferences. They focus on providing good-quality food, a clean environment, and friendly customer service.
+Restaurants can be small cafés, fast-food outlets, or large fine-dining places. Some restaurants also offer takeaway and home delivery services for customer convenience. The main goal of a food restaurant is to provide delicious food, comfort, and a pleasant dining experience for customers.</p>
+    </div>
+    <iframe src="https://www.youtube.com/embed/xPPLbEFbCAo?si=JWH7VjnxGBnRUOhk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    
+    <div id="menu">
+        <h1 style="color: white;">Menu Items</h1>
+
+        <div class="menu-item">
+            <div>
+                <h1 style="color: blue;">Noodles</h1>
+            </div>
+            <div>
+                <img class="images" src="https://r2.starryai.com/results/1038842798/d3cf08a9-6e42-4c1b-9b8e-ee2c029ae1c4.webp">
+                <h2>Hot Spicy Noodles</h2>
+                <h3>Price : $280</h3>
+            </div>
+            <div>
+                <img class="images" src="https://nomadette.com/wp-content/uploads/2020/10/Yakisoba.jpg">
+                <h2>Japanese Noodles Stir Fry</h2>
+                <h3>Price : $300</h3>
+            </div>
+            <div>
+                <img class="images" src="https://www.indianhealthyrecipes.com/wp-content/uploads/2016/05/veg-noodles-recipe-05.webp">
+                <h2>Veg Noodles </h2>
+                <h3>Price : $150</h3>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div>
+                <h1 style="color: blue;">Biryani</h1>
+            </div>
+            <div>
+                <img class="images" src="https://www.aslipakpunjab.com/assets/img/food-list/lunch-1.jpg">
+                <h2>Hot Spicy Biryani</h2>
+                <h3>Price : $350</h3>
+            </div>
+            <div>
+                <img class="images" src="https://t3.ftcdn.net/jpg/15/34/84/60/360_F_1534846076_WCM3B6GqQ3yUaifYxx5pT5gviMSvTyXC.jpg">
+                <h2>Chicken Biryani</h2>
+                <h3>Price : $200</h3>
+            </div>
+             <div>
+                <img class="images" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7u3S-8HyhUnI4NDJxbBeiuqnT-HkbQuR7Q&s">
+                <h2>Mutton Biryani</h2>
+                <h3>Price : $280</h3>
+            </div>
+        </div>
+        
+
+        <div class="menu-item">
+            <div>
+                <h1 style="color: blue;">Burger</h1>
+            </div>
+            <div>
+                <img class="images" src="https://thumbs.dreamstime.com/b/tasty-burger-french-fries-fire-close-up-home-made-flames-137249900.jpg">
+                <h2>Hot Spicy Burger</h2>
+                <h3>Price : $350</h3>
+            </div>
+            <div>
+                <img class="images" src="https://media.istockphoto.com/id/521207406/photo/southern-country-fried-chicken-sandwich.jpg?s=612x612&w=0&k=20&c=XfttLSxEO2YAjop4Gy0CIb1L5N_OK1tTKxmkiPr3QD8=">
+                <h2>Chicken Burger</h2>
+                <h3>Price : $180</h3>
+            </div>
+            <div>
+                <img class="images" src="https://assets.epicurious.com/photos/5c745a108918ee7ab68daf79/1:1/w_2503,h_2503,c_limit/Smashburger-recipe-120219.jpg">
+                <h2>Cheese Burger</h2>
+                <h3>Price : $80</h3>
+            </div>
+        </div>  
+        
+        <div class="menu-item">
+            <div>
+                <h1 style="color: blue;">Pizza</h1>
+            </div>
+            <div>
+                <img class="images" src="https://media.istockphoto.com/id/603873020/photo/wood-fired-pizza-with-flames.jpg?s=612x612&w=0&k=20&c=oOgTpMde20tN6NaVFAGgWAeD-MjxLUhFkgYQr01PLAg=">
+                <h2>Hot Spicy Pizza</h2>
+                <h3>Price : $350</h3>
+            </div>
+            <div>
+                <img class="images" src="https://thumbs.dreamstime.com/b/chicken-pizza-pan-spicy-125364336.jpg">
+                <h2>Chicken Pizza</h2>
+                <h3>Price : $180</h3>
+            </div>
+            <div>
+                <img class="images" src="https://t3.ftcdn.net/jpg/06/36/30/26/360_F_636302609_Tb1JtDTQ4zawO0ub6L2fHzlrW586f9tr.jpg">
+                <h2>Cheese Pizza</h2>
+                <h3>Price : $80</h3>
+            </div>
+        </div>
+    </div>
+        
+    <footer style="background-color: white; display: flex; margin-top: 5%;">
+       <div id="contact">
+       <h1>Contact☎️</h1>
+       <div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2807.6142327468247!2d78.16267787504857!3d11.236728988941424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTHCsDE0JzEyLjIiTiA3OMKwMDknNTQuOSJF!5e1!3m2!1sen!2sin!4v1765953953422!5m2!1sen!2sin" width="180" height="120" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+       </div>
+       <div>
+        <h4>Contact :</h4> <a>+91 987654321</a>
+        <h4>Address :</h4> <p>3/318 C 1, Mariyamman Kovil Street, Valayapatti, Mohanur, Namakkal, Tamil Nadu 637020</p>
+        <h4>Email   :</h4> <a> ranjanirestaurant@gmail.com </a>
+       </div>
+       </div>
+       
+       <form>
+        <h1 style="color: white;">Registration Form</h1>
+        <div class="label">
+            <label><b>Name</b></label>
+            <input type="text" placeholder="Enter Your Name">
+        </div>
+        <div class="label">
+            <label><b>Email</b></label>
+            <input type="email" placeholder="Enter Your Email">
+        </div>
+        <div class="label">
+            <label><b>Contact</b></label>
+            <input type="text" placeholder="Enter Your Number">
+        </div>    
+        <div class="label">
+            <label><b>Address</b></label>
+            <textarea width="15%" height="20%" placeholder="Enter Your Address" type="text"></textarea>
+        </div>
+        <div style="align-items: center; justify-content: center; text-align: center;">
+            <button type="submit">Register</button>
+        </div>
+    </form>
+
+    </footer>
+</body>
+</html>
